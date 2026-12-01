@@ -93,6 +93,16 @@ Keep the top lines of your chatbox empty, so your infoboxes have room.
 
 [Plugin Hub page](https://runelite.net/plugin-hub/show/chatbox-controller) · [Source and issues](https://github.com/2hBuilds/chatbox-controller)
 
+## 2h NPC Chat Text
+
+What NPCs say goes into your chat box as Name: text, so you can read it later.
+
+- What NPCs say over their heads as they walk around, and what they say to you in dialogue
+- Hover an NPC's name for a card with its wiki picture and first paragraph
+- Ignore NPCs by name, show only the ones you list, or only those near you
+
+[Plugin Hub page](https://runelite.net/plugin-hub/show/npc-chat-text) · [Source and issues](https://github.com/2hBuilds/npc-chat-text)
+
 ## Contact
 
 Bugs or ideas: join the [2hBuilds Discord](https://discord.gg/nsam4CfWzf) or open an issue on the plugin's page.
