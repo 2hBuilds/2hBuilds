@@ -103,6 +103,16 @@ What NPCs say goes into your chat box as Name: text, so you can read it later.
 
 [Plugin Hub page](https://runelite.net/plugin-hub/show/npc-chat-text) · [Source and issues](https://github.com/2hBuilds/npc-chat-text)
 
+## 2h Sailing Shipwright
+
+See what every Sailing upgrade does before you build it, for every boat you own.
+
+- Before and after for each part and facility: speed, hitpoints, armour, cargo and the waters it opens
+- What fits in each free hotspot, with the materials counted from your bank and inventory
+- An inventory check that shows what you still need to carry, with your bank showing only those materials
+
+[Plugin Hub page](https://runelite.net/plugin-hub/show/sailing-shipwright) · [Source and issues](https://github.com/2hBuilds/sailing-shipwright)
+
 ## Contact
 
 Bugs or ideas: join the [2hBuilds Discord](https://discord.gg/nsam4CfWzf) or open an issue on the plugin's page.
