@@ -113,6 +113,16 @@ See what every Sailing upgrade does before you build it, for every boat you own.
 
 [Plugin Hub page](https://runelite.net/plugin-hub/show/sailing-shipwright) · [Source and issues](https://github.com/2hBuilds/sailing-shipwright)
 
+## 2h Kill Shot
+
+Marks a monster the tick you fire the shot that will kill it, before the hitsplat, so you can click the next one straight away.
+
+- Works with ranged, magic and melee, on any monster, and never marks a hit that might leave it alive
+- Pick an outline, tile, hull or filled hull, its colour and thickness, and an optional fade
+- Off for players, multi-target attacks, instances and boss fights unless you turn them on
+
+[Plugin Hub page](https://runelite.net/plugin-hub/show/kill-shot) · [Source and issues](https://github.com/2hBuilds/kill-shot)
+
 ## Contact
 
 Bugs or ideas: join the [2hBuilds Discord](https://discord.gg/nsam4CfWzf) or open an issue on the plugin's page.
