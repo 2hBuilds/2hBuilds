@@ -123,9 +123,9 @@ Marks a monster the tick you fire the shot that will kill it, before the hitspla
 
 [Plugin Hub page](https://runelite.net/plugin-hub/show/kill-shot) · [Source and issues](https://github.com/2hBuilds/kill-shot)
 
-## 2h Shift Walk Always
+## 2h Shift Walk Here
 
-Hold shift and click: if it's a walkable tile you walk there, no matter what is under the mouse.
+Hold shift and click: if it's a walkable tile you move there, no matter what is under the mouse.
 
 - Works over bosses, NPCs, objects, items on the floor and boats
 - Players, the minimap orbs, your inventory and the helm work as before
